@@ -10,7 +10,13 @@ public class maiorNumero {
 
         int maior = Math.max(a, b);
 
-        System.out.println("O maior número é: " + maior );
+        if(a != b){
+            System.out.println("O maior número é: " + maior );
+        }else {
+            System.out.println("Os números são iguais!");1
+        }
+
+
 
 
     }
